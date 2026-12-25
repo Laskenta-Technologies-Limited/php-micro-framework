@@ -1,0 +1,28 @@
+{
+    "name": "laskenta/php-micro-framework",
+    "description": "A tiny, secure PHP 8 micro framework: router, middleware, PDO, views, CSRF and validation. Runs on shared hosting without Composer.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Laskenta Technologies Limited",
+            "email": "support@laskentatech.pro",
+            "homepage": "https://laskentatech.pro"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Micro\\": "src/",
+            "App\\": "app/"
+        },
+        "files": ["src/helpers.php"]
+    },
+    "scripts": {
+        "test": "php tests/run.php",
+        "serve": "php -S localhost:8000 -t public"
+    }
+}
